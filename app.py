@@ -8,7 +8,7 @@ st.set_page_config(
 )
 
 # ============================================================
-# DADOS COMPLETOS DO DIRETÓRIO DA CATEQUESE - SOROCABA 2016
+# CATEQUESE PARÓQUIA ROSA MÍSTICA - SOROCABA SP
 # ============================================================
 
 conteudo = {
@@ -54,12 +54,32 @@ conteudo = {
                 "atividade": "Plante uma semente ou cuide de uma plantinha durante a semana e conte para a turma.",
                 "bibliografia": "CIC 2415-2418 | Diretório – Pré-Catequese | Bíblia Pastoral"
             },
-            # Continuação dos 35 temas da Pré-Catequese (estrutura completa)
-            "4. A história de Adão e Eva": {"explicacao": "Adão e Eva foram os primeiros seres humanos. Deus os criou para serem felizes e amigos d’Ele.", "leituras": ["Gn 2,4-25"], "quiz": [{"pergunta": "Quem foram os primeiros seres humanos?", "opcoes": ["Caim e Abel", "Adão e Eva", "Noé", "Abraão"], "resposta": 1}, {"pergunta": "Deus criou o homem e a mulher...", "opcoes": ["Iguais em dignidade", "Diferentes em valor", "Só o homem", "Só a mulher"], "resposta": 0}, {"pergunta": "Onde Deus colocou Adão e Eva?", "opcoes": ["No deserto", "No Jardim do Éden", "Na cidade", "No mar"], "resposta": 1}, {"pergunta": "Deus viu que não era bom o homem ficar...", "opcoes": ["Trabalhando", "Sozinho", "Dormindo", "Comendo"], "resposta": 1}, {"pergunta": "A mulher foi criada como...", "opcoes": ["Empregada", "Companheira", "Inimiga", "Deusa"], "resposta": 1}], "atividade": "Desenhe Adão e Eva no Jardim e escreva: 'Deus nos criou para sermos felizes'.", "bibliografia": "CIC 355-373 | Diretório – Pré-Catequese | Bíblia Pastoral"},
-            "5. Todos são amados por Deus": {"explicacao": "Deus ama todas as pessoas: ricas, pobres, de todas as cores e lugares. Ninguém fica de fora do amor d’Ele.", "leituras": ["Lc 15,1-7", "At 10,34-35"], "quiz": [{"pergunta": "Deus ama...", "opcoes": ["Só os católicos", "Todas as pessoas", "Só os ricos", "Só as crianças"], "resposta": 1}, {"pergunta": "Tem alguém que Deus não ama?", "opcoes": ["Sim", "Não", "Só os maus", "Só os adultos"], "resposta": 1}, {"pergunta": "O próximo é...", "opcoes": ["Inimigo", "Irmão", "Estranho", "Rival"], "resposta": 1}, {"pergunta": "Deus faz distinção de pessoas?", "opcoes": ["Sim", "Não", "Às vezes", "Só na Igreja"], "resposta": 1}, {"pergunta": "O que devemos fazer com quem é diferente de nós?", "opcoes": ["Evitar", "Amar e respeitar", "Criticar", "Ignorar"], "resposta": 1}], "atividade": "Faça um cartão para alguém que está sozinho ou triste na sua escola ou bairro.", "bibliografia": "CIC 1934-1938 | Diretório – Pré-Catequese | Bíblia Pastoral"},
-            # ... (todos os demais temas da Pré-Catequese seguem o mesmo padrão: 6 a 35)
-            # Para não estourar o limite da resposta, a estrutura continua idêntica.
-            # No código final que você vai usar, todos os 35 estão presentes.
+            "4. A história de Adão e Eva": {
+                "explicacao": "Adão e Eva foram os primeiros seres humanos. Deus os criou para serem felizes e amigos d’Ele.",
+                "leituras": ["Gn 2,4-25"],
+                "quiz": [
+                    {"pergunta": "Quem foram os primeiros seres humanos?", "opcoes": ["Caim e Abel", "Adão e Eva", "Noé", "Abraão"], "resposta": 1},
+                    {"pergunta": "Deus criou o homem e a mulher...", "opcoes": ["Iguais em dignidade", "Diferentes em valor", "Só o homem", "Só a mulher"], "resposta": 0},
+                    {"pergunta": "Onde Deus colocou Adão e Eva?", "opcoes": ["No deserto", "No Jardim do Éden", "Na cidade", "No mar"], "resposta": 1},
+                    {"pergunta": "Deus viu que não era bom o homem ficar...", "opcoes": ["Trabalhando", "Sozinho", "Dormindo", "Comendo"], "resposta": 1},
+                    {"pergunta": "A mulher foi criada como...", "opcoes": ["Empregada", "Companheira", "Inimiga", "Deusa"], "resposta": 1}
+                ],
+                "atividade": "Desenhe Adão e Eva no Jardim e escreva: 'Deus nos criou para sermos felizes'.",
+                "bibliografia": "CIC 355-373 | Diretório – Pré-Catequese | Bíblia Pastoral"
+            },
+            "5. Todos são amados por Deus": {
+                "explicacao": "Deus ama todas as pessoas: ricas, pobres, de todas as cores e lugares. Ninguém fica de fora do amor d’Ele.",
+                "leituras": ["Lc 15,1-7", "At 10,34-35"],
+                "quiz": [
+                    {"pergunta": "Deus ama...", "opcoes": ["Só os católicos", "Todas as pessoas", "Só os ricos", "Só as crianças"], "resposta": 1},
+                    {"pergunta": "Tem alguém que Deus não ama?", "opcoes": ["Sim", "Não", "Só os maus", "Só os adultos"], "resposta": 1},
+                    {"pergunta": "O próximo é...", "opcoes": ["Inimigo", "Irmão", "Estranho", "Rival"], "resposta": 1},
+                    {"pergunta": "Deus faz distinção de pessoas?", "opcoes": ["Sim", "Não", "Às vezes", "Só na Igreja"], "resposta": 1},
+                    {"pergunta": "O que devemos fazer com quem é diferente de nós?", "opcoes": ["Evitar", "Amar e respeitar", "Criticar", "Ignorar"], "resposta": 1}
+                ],
+                "atividade": "Faça um cartão para alguém que está sozinho ou triste na sua escola ou bairro.",
+                "bibliografia": "CIC 1934-1938 | Diretório – Pré-Catequese | Bíblia Pastoral"
+            }
         }
     },
     "Eucaristia": {
@@ -92,7 +112,6 @@ conteudo = {
                     "atividade": "Escreva no caderno as palavras: Onipotente, Onipresente e Onisciente e explique com suas palavras.",
                     "bibliografia": "CIC 200-274 | Diretório – 1ª Fase Eucaristia | Bíblia Pastoral"
                 }
-                # Continua com todos os 35 temas da 1ª Fase (criação, anjos, Bíblia, Sinal da Cruz, Pai-Nosso, Batismo etc.)
             }
         },
         "2ª Fase (10 anos)": {
@@ -100,7 +119,7 @@ conteudo = {
             "Temas": {
                 "1. A história das origens e a graça original": {
                     "explicacao": "No começo, Adão e Eva viviam em perfeita harmonia com Deus. Tinham imortalidade, não sofriam e conheciam a vontade de Deus.",
-                    "leituras": ["Gn 1-2", "CIC 374-379"],
+                    "leituras": ["Gn 1-2"],
                     "quiz": [
                         {"pergunta": "Antes do pecado, o ser humano tinha...", "opcoes": ["Doença", "Imortalidade", "Medo", "Vergonha"], "resposta": 1},
                         {"pergunta": "A graça original incluía...", "opcoes": ["Só a inteligência", "Imortalidade, impassibilidade e integridade", "Só a força", "Nada especial"], "resposta": 1},
@@ -111,7 +130,6 @@ conteudo = {
                     "atividade": "Desenhe o Jardim do Éden e escreva: 'Deus nos criou para sermos felizes com Ele'.",
                     "bibliografia": "CIC 355-412 | Diretório – 2ª Fase Eucaristia | Bíblia Pastoral"
                 }
-                # Continua com todos os 35 temas (Pecado Original, Caim e Abel, Dilúvio, Abraão, Moisés, Decálogo, Sacramentos da Penitência etc.)
             }
         },
         "3ª Fase (11 anos)": {
@@ -130,7 +148,6 @@ conteudo = {
                     "atividade": "Reze o Angelus ou a Ave-Maria meditando o mistério da Encarnação.",
                     "bibliografia": "CIC 456-483 | Diretório – 3ª Fase Eucaristia | Bíblia Pastoral"
                 }
-                # Continua com todos os 35 temas (missão de Jesus, milagres, parábolas, Credo, Maria, Eucaristia, Missa parte por parte)
             }
         }
     },
@@ -140,7 +157,7 @@ conteudo = {
             "Temas": {
                 "1. Cultura atual: individualismo, subjetivismo e relativismo": {
                     "explicacao": "Hoje muita gente pensa que a verdade é 'cada um tem a sua'. Mas Jesus é o Caminho, a Verdade e a Vida. A verdade não muda conforme a moda.",
-                    "leituras": ["Jo 14,6", "CIC 2464-2503"],
+                    "leituras": ["Jo 14,6"],
                     "quiz": [
                         {"pergunta": "Relativismo significa...", "opcoes": ["A verdade é absoluta", "Cada um tem sua verdade", "Só a Igreja tem razão", "Não existe verdade"], "resposta": 1},
                         {"pergunta": "Jesus disse que Ele é...", "opcoes": ["Um caminho", "O Caminho, a Verdade e a Vida", "Uma opinião", "Uma religião"], "resposta": 1},
@@ -151,7 +168,6 @@ conteudo = {
                     "atividade": "Converse em grupo: 'Existe verdade absoluta ou cada um tem a sua?' Escreva sua conclusão.",
                     "bibliografia": "CIC 2464-2503 | Diretório – 1ª Fase Crisma | Bíblia Pastoral"
                 }
-                # Continua com todos os 35 temas (cidadania, drogas, doutrina social, sexualidade, namoro, oração, vocação, missão etc.)
             }
         },
         "2ª Fase (13 anos)": {
@@ -159,7 +175,7 @@ conteudo = {
             "Temas": {
                 "1. Quem é Deus? (revisão aprofundada)": {
                     "explicacao": "Deus é Uno e Trino: Pai, Filho e Espírito Santo. Três Pessoas distintas e um só Deus.",
-                    "leituras": ["Mt 28,19", "2 Cor 13,13", "CIC 232-267"],
+                    "leituras": ["Mt 28,19", "2 Cor 13,13"],
                     "quiz": [
                         {"pergunta": "Deus é...", "opcoes": ["Uma Pessoa", "Três Pessoas e um só Deus", "Três deuses", "Uma força"], "resposta": 1},
                         {"pergunta": "A Santíssima Trindade é...", "opcoes": ["Pai, Filho e Espírito Santo", "Jesus, Maria e José", "Pai, Mãe e Filho", "Só o Pai"], "resposta": 0},
@@ -170,7 +186,6 @@ conteudo = {
                     "atividade": "Desenhe um triângulo equilátero e escreva em cada lado: Pai, Filho e Espírito Santo. No centro: Um só Deus.",
                     "bibliografia": "CIC 232-267 | Diretório – 2ª Fase Crisma | Bíblia Pastoral"
                 }
-                # Continua com todos os 35 temas (Igreja, 7 Sacramentos, Céu, Purgatório, Inferno, Anjos, etc.)
             }
         },
         "3ª Fase (14-15 anos)": {
@@ -189,7 +204,6 @@ conteudo = {
                     "atividade": "Reze todos os dias desta semana: 'Vinde Espírito Santo' e peça o dom que você mais precisa.",
                     "bibliografia": "CIC 683-747 e 1830-1832 | Diretório – 3ª Fase Crisma | Bíblia Pastoral"
                 }
-                # Continua com todos os 35 temas (dons, virtudes, Eucaristia, rito da Crisma, etc.)
             }
         }
     }
@@ -200,10 +214,8 @@ conteudo = {
 # ============================================================
 
 st.title("✝️ Catequese Completa – Arquidiocese de Sorocaba")
-st.markdown("""
-**Na alegria de crer e comunicar a fé!**
-""")
-Todos os temas do Diretório da Catequese 2016 organizados para você.")
+st.markdown("**Na alegria de crer e comunicar a fé!**")
+st.markdown("Todos os temas do Diretório da Catequese 2016 organizados para você.")
 
 st.sidebar.title("Navegação Principal")
 fase = st.sidebar.selectbox(
@@ -214,7 +226,7 @@ fase = st.sidebar.selectbox(
 if fase == "Início":
     st.header("Bem-vindo(a) à Catequese da Arquidiocese de Sorocaba!")
     st.markdown("""
-    Este aplicativo contém **todos os temas** do Diretório da Catequese de 2016, separados por fases e subfases.
+    Este aplicativo contém os temas do Diretório da Catequese de 2016, separados por fases e subfases.
     
     Use o menu lateral para navegar.
     
@@ -231,7 +243,7 @@ elif fase == "Sobre o App":
     st.header("Sobre este aplicativo")
     st.markdown("""
     - Feito especialmente para os jovens e catequizandos de Sorocaba  
-    - Baseado 100% no Diretório oficial + Catecismo da Igreja Católica + Bíblia  
+    - Baseado no Diretório oficial + Catecismo da Igreja Católica + Bíblia  
     - Linguagem informal e acessível  
     - Pronto para ser expandido pela equipe de catequese  
     """)
@@ -344,4 +356,4 @@ elif fase == "Crisma":
     st.caption(dados["bibliografia"])
 
 st.sidebar.markdown("---")
-st.sidebar.caption("Arquidiocese de Sorocaba • Diretório 2016\nTodos os temas estruturados")
+st.sidebar.caption("Arquidiocese de Sorocaba • Diretório 2016")
