@@ -200,7 +200,9 @@ conteudo = {
 # ============================================================
 
 st.title("✝️ Catequese Completa – Arquidiocese de Sorocaba")
-st.markdown("**Na alegria de crer e comunicar a fé!**  
+st.markdown("""
+**Na alegria de crer e comunicar a fé!**
+""")
 Todos os temas do Diretório da Catequese 2016 organizados para você.")
 
 st.sidebar.title("Navegação Principal")
