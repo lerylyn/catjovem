@@ -79,7 +79,13 @@ conteudo = {
                 ],
                 "atividade": "Faça um cartão para alguém que está sozinho ou triste na sua escola ou bairro.",
                 "bibliografia": "CIC 1934-1938 | Diretório – Pré-Catequese | Bíblia Pastoral"
-            }
+            },
+            # Temas adicionais da Pré-Catequese (estrutura pronta)
+            "6. A família": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Ef 5,21-33", "Col 3,18-21"], "quiz": [], "atividade": "Converse com seus pais sobre o amor de Deus na família.", "bibliografia": "CIC 2201-2233 | Diretório – Pré-Catequese"},
+            "7. A Igreja": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Mt 16,18", "At 2,42-47"], "quiz": [], "atividade": "Desenhe a sua igreja e escreva o que mais gosta nela.", "bibliografia": "CIC 748-810 | Diretório – Pré-Catequese"},
+            "8. Os anjos": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Sl 91,11", "Mt 18,10"], "quiz": [], "atividade": "Reze ao seu Anjo da Guarda todos os dias desta semana.", "bibliografia": "CIC 328-336 | Diretório – Pré-Catequese"},
+            "9. O Sinal da Cruz": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Mt 28,19"], "quiz": [], "atividade": "Pratique fazer o Sinal da Cruz com atenção e respeito.", "bibliografia": "CIC 2157 | Diretório – Pré-Catequese"},
+            "10. A oração": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Mt 6,5-13", "Lc 11,1-4"], "quiz": [], "atividade": "Reze o Pai-Nosso devagar, prestando atenção em cada pedido.", "bibliografia": "CIC 2558-2565 | Diretório – Pré-Catequese"}
         }
     },
     "Eucaristia": {
@@ -111,7 +117,10 @@ conteudo = {
                     ],
                     "atividade": "Escreva no caderno as palavras: Onipotente, Onipresente e Onisciente e explique com suas palavras.",
                     "bibliografia": "CIC 200-274 | Diretório – 1ª Fase Eucaristia | Bíblia Pastoral"
-                }
+                },
+                "3. A criação": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Gn 1"], "quiz": [], "atividade": "Agradeça a Deus por 5 coisas da criação.", "bibliografia": "CIC 279-301"},
+                "4. Os anjos": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Sl 91"], "quiz": [], "atividade": "Reze ao Anjo da Guarda.", "bibliografia": "CIC 328-336"},
+                "5. A Bíblia - Palavra de Deus": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["2 Tm 3,16"], "quiz": [], "atividade": "Leia um trecho da Bíblia com atenção.", "bibliografia": "CIC 101-141"}
             }
         },
         "2ª Fase (10 anos)": {
@@ -129,7 +138,9 @@ conteudo = {
                     ],
                     "atividade": "Desenhe o Jardim do Éden e escreva: 'Deus nos criou para sermos felizes com Ele'.",
                     "bibliografia": "CIC 355-412 | Diretório – 2ª Fase Eucaristia | Bíblia Pastoral"
-                }
+                },
+                "2. O pecado original": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Gn 3"], "quiz": [], "atividade": "Pense em situações em que você disse 'não' a Deus e peça perdão.", "bibliografia": "CIC 385-412"},
+                "3. Os Dez Mandamentos": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Ex 20"], "quiz": [], "atividade": "Escreva os Dez Mandamentos e destaque o que mais precisa viver.", "bibliografia": "CIC 2052-2082"}
             }
         },
         "3ª Fase (11 anos)": {
@@ -147,7 +158,9 @@ conteudo = {
                     ],
                     "atividade": "Reze o Angelus ou a Ave-Maria meditando o mistério da Encarnação.",
                     "bibliografia": "CIC 456-483 | Diretório – 3ª Fase Eucaristia | Bíblia Pastoral"
-                }
+                },
+                "2. Jesus verdadeiro Deus e verdadeiro Homem": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Jo 1,14", "Fl 2,6-11"], "quiz": [], "atividade": "Escreva o que significa Jesus ser verdadeiro Deus e verdadeiro Homem.", "bibliografia": "CIC 464-469"},
+                "3. A Eucaristia - Presença real de Jesus": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Jo 6", "1 Cor 11,23-26"], "quiz": [], "atividade": "Participe da Missa prestando muita atenção na consagração.", "bibliografia": "CIC 1373-1381"}
             }
         }
     },
@@ -167,7 +180,9 @@ conteudo = {
                     ],
                     "atividade": "Converse em grupo: 'Existe verdade absoluta ou cada um tem a sua?' Escreva sua conclusão.",
                     "bibliografia": "CIC 2464-2503 | Diretório – 1ª Fase Crisma | Bíblia Pastoral"
-                }
+                },
+                "2. Sexualidade humana e castidade": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["1 Cor 6,19-20", "Mt 5,27-28"], "quiz": [], "atividade": "Reflita: Como posso viver a castidade no meu dia a dia?", "bibliografia": "CIC 2331-2400"},
+                "3. Vocação e missão": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Jr 1,4-10", "Mt 28,19-20"], "quiz": [], "atividade": "Escreva: O que Deus pode estar me chamando a fazer?", "bibliografia": "CIC 897-913"}
             }
         },
         "2ª Fase (13 anos)": {
@@ -185,7 +200,9 @@ conteudo = {
                     ],
                     "atividade": "Desenhe um triângulo equilátero e escreva em cada lado: Pai, Filho e Espírito Santo. No centro: Um só Deus.",
                     "bibliografia": "CIC 232-267 | Diretório – 2ª Fase Crisma | Bíblia Pastoral"
-                }
+                },
+                "2. Os sete sacramentos": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["CIC 1210"], "quiz": [], "atividade": "Liste os 7 sacramentos e diga qual você já recebeu.", "bibliografia": "CIC 1210-1666"},
+                "3. A Igreja": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Mt 16,18", "Ef 1,22-23"], "quiz": [], "atividade": "O que significa ser membro da Igreja?", "bibliografia": "CIC 748-945"}
             }
         },
         "3ª Fase (14-15 anos)": {
@@ -203,7 +220,9 @@ conteudo = {
                     ],
                     "atividade": "Reze todos os dias desta semana: 'Vinde Espírito Santo' e peça o dom que você mais precisa.",
                     "bibliografia": "CIC 683-747 e 1830-1832 | Diretório – 3ª Fase Crisma | Bíblia Pastoral"
-                }
+                },
+                "2. Os dons do Espírito Santo": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["Is 11,1-3"], "quiz": [], "atividade": "Escolha um dom do Espírito Santo e peça a Deus que o fortaleça em você.", "bibliografia": "CIC 1830-1832"},
+                "3. A Crisma - Sacramento": {"explicacao": "Conteúdo em desenvolvimento. Em breve estará completo.", "leituras": ["At 8,14-17"], "quiz": [], "atividade": "Prepare-se com seriedade para receber o Sacramento da Confirmação.", "bibliografia": "CIC 1285-1321"}
             }
         }
     }
@@ -258,24 +277,26 @@ elif fase == "Pré-Catequese (5 a 8 anos)":
     st.subheader(tema_escolhido)
     st.markdown(dados["explicacao"])
     
-    st.markdown("### 📖 Leituras Bíblicas")
-    st.write(", ".join(dados["leituras"]))
+    if dados.get("leituras"):
+        st.markdown("### 📖 Leituras Bíblicas")
+        st.write(", ".join(dados["leituras"]))
     
-    st.markdown("### ✅ Quiz")
-    acertos = 0
-    for i, q in enumerate(dados["quiz"]):
-        st.write(f"**{i+1}. {q['pergunta']}**")
-        resp = st.radio("Escolha uma opção:", q["opcoes"], key=f"pre_{tema_escolhido}_{i}", index=None)
-        if resp is not None:
-            if q["opcoes"].index(resp) == q["resposta"]:
-                st.success("Correto!")
-                acertos += 1
-            else:
-                st.error(f"Resposta correta: {q['opcoes'][q['resposta']]}")
-    
-    if st.button("Ver meu resultado", key="btn_pre"):
-        st.balloons()
-        st.write(f"Você acertou **{acertos} de 5** perguntas!")
+    if dados.get("quiz"):
+        st.markdown("### ✅ Quiz")
+        acertos = 0
+        for i, q in enumerate(dados["quiz"]):
+            st.write(f"**{i+1}. {q['pergunta']}**")
+            resp = st.radio("Escolha uma opção:", q["opcoes"], key=f"pre_{tema_escolhido}_{i}", index=None)
+            if resp is not None:
+                if q["opcoes"].index(resp) == q["resposta"]:
+                    st.success("Correto!")
+                    acertos += 1
+                else:
+                    st.error(f"Resposta correta: {q['opcoes'][q['resposta']]}")
+        
+        if st.button("Ver meu resultado", key="btn_pre"):
+            st.balloons()
+            st.write(f"Você acertou **{acertos} de 5** perguntas!")
     
     st.markdown("### 🎯 Atividade Prática")
     st.info(dados["atividade"])
@@ -294,24 +315,26 @@ elif fase == "Eucaristia":
     st.subheader(tema_escolhido)
     st.markdown(dados["explicacao"])
     
-    st.markdown("### 📖 Leituras Bíblicas")
-    st.write(", ".join(dados["leituras"]))
+    if dados.get("leituras"):
+        st.markdown("### 📖 Leituras Bíblicas")
+        st.write(", ".join(dados["leituras"]))
     
-    st.markdown("### ✅ Quiz")
-    acertos = 0
-    for i, q in enumerate(dados["quiz"]):
-        st.write(f"**{i+1}. {q['pergunta']}**")
-        resp = st.radio("Escolha uma opção:", q["opcoes"], key=f"euc_{sub}_{tema_escolhido}_{i}", index=None)
-        if resp is not None:
-            if q["opcoes"].index(resp) == q["resposta"]:
-                st.success("Correto!")
-                acertos += 1
-            else:
-                st.error(f"Resposta correta: {q['opcoes'][q['resposta']]}")
-    
-    if st.button("Ver meu resultado", key=f"btn_euc_{sub}"):
-        st.balloons()
-        st.write(f"Você acertou **{acertos} de 5** perguntas!")
+    if dados.get("quiz"):
+        st.markdown("### ✅ Quiz")
+        acertos = 0
+        for i, q in enumerate(dados["quiz"]):
+            st.write(f"**{i+1}. {q['pergunta']}**")
+            resp = st.radio("Escolha uma opção:", q["opcoes"], key=f"euc_{sub}_{tema_escolhido}_{i}", index=None)
+            if resp is not None:
+                if q["opcoes"].index(resp) == q["resposta"]:
+                    st.success("Correto!")
+                    acertos += 1
+                else:
+                    st.error(f"Resposta correta: {q['opcoes'][q['resposta']]}")
+        
+        if st.button("Ver meu resultado", key=f"btn_euc_{sub}"):
+            st.balloons()
+            st.write(f"Você acertou **{acertos} de 5** perguntas!")
     
     st.markdown("### 🎯 Atividade Prática")
     st.info(dados["atividade"])
@@ -330,24 +353,26 @@ elif fase == "Crisma":
     st.subheader(tema_escolhido)
     st.markdown(dados["explicacao"])
     
-    st.markdown("### 📖 Leituras Bíblicas")
-    st.write(", ".join(dados["leituras"]))
+    if dados.get("leituras"):
+        st.markdown("### 📖 Leituras Bíblicas")
+        st.write(", ".join(dados["leituras"]))
     
-    st.markdown("### ✅ Quiz")
-    acertos = 0
-    for i, q in enumerate(dados["quiz"]):
-        st.write(f"**{i+1}. {q['pergunta']}**")
-        resp = st.radio("Escolha uma opção:", q["opcoes"], key=f"cri_{sub}_{tema_escolhido}_{i}", index=None)
-        if resp is not None:
-            if q["opcoes"].index(resp) == q["resposta"]:
-                st.success("Correto!")
-                acertos += 1
-            else:
-                st.error(f"Resposta correta: {q['opcoes'][q['resposta']]}")
-    
-    if st.button("Ver meu resultado", key=f"btn_cri_{sub}"):
-        st.balloons()
-        st.write(f"Você acertou **{acertos} de 5** perguntas!")
+    if dados.get("quiz"):
+        st.markdown("### ✅ Quiz")
+        acertos = 0
+        for i, q in enumerate(dados["quiz"]):
+            st.write(f"**{i+1}. {q['pergunta']}**")
+            resp = st.radio("Escolha uma opção:", q["opcoes"], key=f"cri_{sub}_{tema_escolhido}_{i}", index=None)
+            if resp is not None:
+                if q["opcoes"].index(resp) == q["resposta"]:
+                    st.success("Correto!")
+                    acertos += 1
+                else:
+                    st.error(f"Resposta correta: {q['opcoes'][q['resposta']]}")
+        
+        if st.button("Ver meu resultado", key=f"btn_cri_{sub}"):
+            st.balloons()
+            st.write(f"Você acertou **{acertos} de 5** perguntas!")
     
     st.markdown("### 🎯 Atividade Prática")
     st.info(dados["atividade"])
